@@ -1,0 +1,40 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="JSHint" enabled="true" level="ERROR" enabled_by_default="true" />
+    <inspection_tool class="PyInterpreterInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="INFORMATION" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="django-ckeditor-5" />
+          <option value="django-cors-headers" />
+          <option value="djangorestframework" />
+          <option value="djangorestframework_simplejwt" />
+          <option value="gunicorn" />
+          <option value="inflection" />
+          <option value="packaging" />
+          <option value="pillow" />
+          <option value="psycopg2" />
+          <option value="PyJWT" />
+          <option value="pytz" />
+          <option value="PyYAML" />
+          <option value="rest_framework_simplejwt" />
+          <option value="uritemplate" />
+          <option value="whitenoise" />
+          <option value="jinja2" />
+          <option value="django-filter" />
+          <option value="djoser" />
+          <option value="django-modeltranslation" />
+          <option value="drf_yasg" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="str.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
